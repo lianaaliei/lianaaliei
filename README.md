@@ -12,7 +12,7 @@
 
 ---
 
-I'm a Computer Science student passionate about software development and web technologies. I enjoy building clean, responsive websites, learning new technologies, and creating projects that help me grow as a developer.
+I'm a software engineering student passionate about software development and web technologies. I enjoy building clean, responsive websites, learning new technologies, and creating projects that help me grow as a developer.
 
 - 🎓 Computer Science student
 - 💻 Interested in software development and web development
