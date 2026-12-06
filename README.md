@@ -1,5 +1,5 @@
 <h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">, I'm Liana Aliei</h1>
-<h3 align="center">Computer Science Student</h3>
+<h3 align="center">Software Engineering Student</h3>
 
 <p align="center">
   <a href="https://github.com/lianaaliei">
