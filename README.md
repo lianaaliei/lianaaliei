@@ -9,7 +9,7 @@ Databases, compilers, renderers, physics engines and interactive science labs.</
 
 ---
 
-### 🔭 Live science labs
+### Live science labs
 Interactive apps built on live public data. Each one runs in the browser, no install.
 
 | | | |
@@ -20,7 +20,7 @@ Interactive apps built on live public data. Each one runs in the browser, no ins
 
 <sub>More: [Ecologic](https://lianaaliei.github.io/ECOLOGIC/) · [Aether](https://lianaaliei.github.io/AETHER/) · [Veritas](https://lianaaliei.github.io/VERITAS/) · [Matter Lab](https://lianaaliei.github.io/MATTER-LAB/) · [Genome Map](https://lianaaliei.github.io/GENOME-MAP/) · [Bridge](https://lianaaliei.github.io/BRIDGE/) · [Open Knowledge](https://lianaaliei.github.io/OPEN-KNOWLEDGE/)</sub>
 
-### ⚙️ Systems, rebuilt from zero
+### Systems, rebuilt from zero
 | Project | What it is | Lang |
 |---|---|---|
 | [**Quartz**](https://github.com/lianaaliei/Quartz) | Redis-compatible in-memory store, epoll event loop | C |
@@ -32,7 +32,7 @@ Interactive apps built on live public data. Each one runs in the browser, no ins
 | [**GB.rs**](https://github.com/lianaaliei/GB.rs) · [**kernel**](https://github.com/lianaaliei/kernel) | Game Boy emulator in WebAssembly · bare-metal x86_64 kernel | Rust |
 | [**fluid-fire-rs**](https://github.com/lianaaliei/fluid-fire-rs) | Real-time 3D fire in WGSL compute shaders | Rust |
 
-### 🌀 Simulation and learning
+### Simulation and learning
 Path tracers ([PyTracer](https://github.com/lianaaliei/PyTracer), [Prism](https://github.com/lianaaliei/Prism), [Lumen](https://github.com/lianaaliei/lumen)), fluids ([StableFluids](https://github.com/lianaaliei/StableFluids)), terrain ([Erosion](https://github.com/lianaaliei/Erosion)), artificial life ([Lenia](https://github.com/lianaaliei/Lenia), [ParticleLife](https://github.com/lianaaliei/ParticleLife), [Physarum](https://github.com/lianaaliei/physarum)) and neural networks with hand-derived gradients ([NeuralForge](https://github.com/lianaaliei/NeuralForge), [MinGPT](https://github.com/lianaaliei/MinGPT), [DDPM](https://github.com/lianaaliei/DDPM-From-Scratch), [DQN Snake](https://github.com/lianaaliei/dqnsnake)).
 
 <p align="center">
@@ -41,7 +41,7 @@ Path tracers ([PyTracer](https://github.com/lianaaliei/PyTracer), [Prism](https:
   <img src="https://lianaaliei.github.io/img/physarum.webp" width="32%" alt="Physarum render">
 </p>
 
-### 🛠 Toolkit
+### Toolkit
 <p>
   <img src="https://skillicons.dev/icons?i=rust,c,cpp,go,python,js,html,css,sass,threejs,wasm,django,nodejs,git,linux&perline=15" alt="Toolkit">
 </p>
