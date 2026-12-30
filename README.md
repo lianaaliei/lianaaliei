@@ -1,89 +1,54 @@
-<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">, I'm Liana Aliei</h1>
-<h3 align="center">Software Engineering Student</h3>
+<h1 align="center">Liana Aliei</h1>
+<p align="center"><b>Software engineering student who builds things from scratch.</b><br>
+Databases, compilers, renderers, physics engines and interactive science labs.</p>
 
 <p align="center">
-  <a href="https://github.com/lianaaliei">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="lianaaliei.la@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="https://lianaaliei.github.io"><img src="https://img.shields.io/badge/Portfolio-lianaaliei.github.io-d9ff5b?style=for-the-badge&labelColor=07080c" alt="Portfolio"></a>
+  <a href="mailto:lianaaliei.la@gmail.com"><img src="https://img.shields.io/badge/Email-lianaaliei.la%40gmail.com-f2f1ec?style=for-the-badge&labelColor=07080c" alt="Email"></a>
 </p>
 
 ---
 
-I'm a Software Engineering student passionate about software development and web technologies. I enjoy building clean, responsive websites, learning new technologies, and creating projects that help me grow as a developer.
+### 🔭 Live science labs
+Interactive apps built on live public data. Each one runs in the browser, no install.
 
-- 🎓 Software Engineering student
-- 💻 Interested in software development and web development
-- 🌱 Continuously improving my programming skills and building personal projects
-- 🤝 Open to collaborating on open-source and web development projects
+| | | |
+|---|---|---|
+| 🪐 **[Orbit](https://lianaaliei.github.io/ORBIT-UNIVERSE-LAB/)**<br><sub>Solar System, satellites, NASA exoplanets, black holes</sub> | 🌍 **[Atlas](https://lianaaliei.github.io/ATLAS/)**<br><sub>A living Earth on a 3D globe with NASA layers</sub> | 🧪 **[Open Lab](https://lianaaliei.github.io/OPEN-LAB/)**<br><sub>25 virtual physics and chemistry experiments</sub> |
+| 🧠 **[Neuroverse](https://lianaaliei.github.io/NEUROVERSE/)**<br><sub>3D brain and live spiking neurons</sub> | ⚛️ **[Quantum Playground](https://lianaaliei.github.io/QUANTUM-PLAYGROUND/)**<br><sub>Wave packets, interference, the Bloch sphere</sub> | ⏳ **[Chronos](https://lianaaliei.github.io/CHRONOS/)**<br><sub>The history of the universe on live clocks</sub> |
+| 🌊 **[Abyss](https://lianaaliei.github.io/ABYSS/)**<br><sub>Ocean atlas with real species records</sub> | 📜 **[Palimpsest](https://lianaaliei.github.io/PALIMPSEST/)**<br><sub>Recover faded manuscripts with spectral imaging</sub> | 🕸 **[Synapse](https://lianaaliei.github.io/SYNAPSE/)**<br><sub>Research papers as a 3D knowledge graph</sub> |
 
----
+<sub>More: [Ecologic](https://lianaaliei.github.io/ECOLOGIC/) · [Aether](https://lianaaliei.github.io/AETHER/) · [Veritas](https://lianaaliei.github.io/VERITAS/) · [Matter Lab](https://lianaaliei.github.io/MATTER-LAB/) · [Genome Map](https://lianaaliei.github.io/GENOME-MAP/) · [Bridge](https://lianaaliei.github.io/BRIDGE/) · [Open Knowledge](https://lianaaliei.github.io/OPEN-KNOWLEDGE/)</sub>
 
-### 🛠️ Tech Stack
+### ⚙️ Systems, rebuilt from zero
+| Project | What it is | Lang |
+|---|---|---|
+| [**Quartz**](https://github.com/lianaaliei/Quartz) | Redis-compatible in-memory store, epoll event loop | C |
+| [**Squeeze**](https://github.com/lianaaliei/Squeeze) | gzip-compatible DEFLATE compressor, no zlib | C++ |
+| [**Twig**](https://github.com/lianaaliei/Twig) | Git that reads and writes real Git repositories | JavaScript |
+| [**Ember**](https://github.com/lianaaliei/Ember) | Programming language: Pratt parser, bytecode VM | Go |
+| [**Tessera**](https://github.com/lianaaliei/Tessera) | SQL engine with a cost-aware planner and transactions | Python |
+| [**kvdb**](https://github.com/lianaaliei/kvdb) · [**rx**](https://github.com/lianaaliei/rx) · [**rev**](https://github.com/lianaaliei/rev) | LSM-tree store · regex Pike VM · reversible language | Rust |
+| [**GB.rs**](https://github.com/lianaaliei/GB.rs) · [**kernel**](https://github.com/lianaaliei/kernel) | Game Boy emulator in WebAssembly · bare-metal x86_64 kernel | Rust |
+| [**fluid-fire-rs**](https://github.com/lianaaliei/fluid-fire-rs) | Real-time 3D fire in WGSL compute shaders | Rust |
 
-**Languages**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
-</p>
-
-**Frontend**
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white" alt="Sass"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
-</p>
-
-**Frameworks**
-<p>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" alt="Django"/>
-</p>
-
-**Tools**
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
-</p>
-
----
-
-### 💻 Skills
-
-<p align="left">
-  <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5"/></a>
-  <a href="https://www.w3.org/TR/CSS/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3"/></a>
-  <a href="https://sass-lang.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass"/></a>
-  <a href="https://getbootstrap.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap"/></a>
-  <a href="https://www.djangoproject.com/"><img src="https://skillicons.dev/icons?i=django" width="36" height="36" alt="Django"/></a>
-  <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git"/></a>
-  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="36" height="36" alt="GitHub"/></a>
-  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="36" height="36" alt="VS Code"/></a>
-</p>
-
----
-
-### 🌍 Connect with Me
-
-- 🖥️ GitHub: [@lianaaliei](https://github.com/lianaaliei)
-- ✉️ Email: [lianaaliei.la@gmail.com](mailto:lianaaliei.la@gmail.com)
-
----
-
-### 📊 GitHub Stats
+### 🌀 Simulation and learning
+Path tracers ([PyTracer](https://github.com/lianaaliei/PyTracer), [Prism](https://github.com/lianaaliei/Prism), [Lumen](https://github.com/lianaaliei/lumen)), fluids ([StableFluids](https://github.com/lianaaliei/StableFluids)), terrain ([Erosion](https://github.com/lianaaliei/Erosion)), artificial life ([Lenia](https://github.com/lianaaliei/Lenia), [ParticleLife](https://github.com/lianaaliei/ParticleLife), [Physarum](https://github.com/lianaaliei/physarum)) and neural networks with hand-derived gradients ([NeuralForge](https://github.com/lianaaliei/NeuralForge), [MinGPT](https://github.com/lianaaliei/MinGPT), [DDPM](https://github.com/lianaaliei/DDPM-From-Scratch), [DQN Snake](https://github.com/lianaaliei/dqnsnake)).
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lianaaliei&show_icons=true&hide_border=true" alt="Liana's GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lianaaliei&layout=compact&hide_border=true" alt="Liana's most-used languages"/>
+  <img src="https://lianaaliei.github.io/img/pytracer.webp" width="32%" alt="PyTracer render">
+  <img src="https://lianaaliei.github.io/img/erosion.webp" width="32%" alt="Erosion render">
+  <img src="https://lianaaliei.github.io/img/physarum.webp" width="32%" alt="Physarum render">
 </p>
 
----
+### 🛠 Toolkit
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,c,cpp,go,python,js,html,css,sass,threejs,wasm,django,nodejs,git,linux&perline=15" alt="Toolkit">
+</p>
 
-### ⚡ Quote
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lianaaliei/lianaaliei/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/lianaaliei/lianaaliei/output/github-snake.svg">
+</picture>
 
-> *Code. Learn. Build. Repeat.*
+<p align="center"><sub>Code. Learn. Build. Repeat.</sub></p>
